@@ -20,7 +20,7 @@
     <h1 class="text-6xl text-center text-cyan-700 bg-cyan-100">Baap er Bank</h1>
     <div class="flex mx-32 mt-5 justify-center gap-10">
       <fieldset
-      class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
+        class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
       >
         <legend class="fieldset-legend">Deposit</legend>
         <div class="join">
@@ -32,7 +32,9 @@
           />
           <button class="btn join-item bg-success" id="btn-dp">Deposit</button>
         </div>
-        <div class="text-warning hidden mx-5" id="value-warning">Baaper Taka niye fezlami?</div>
+        <div class="text-warning hidden mx-5" id="value-warning">
+          Baaper Taka niye fezlami?
+        </div>
       </fieldset>
       <fieldset
         class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
@@ -49,29 +51,38 @@
         </div>
       </fieldset>
     </div>
-    <h1 class="text-3xl font-bold text-white text-center my-6" >Transaction History</h1>
-    <div class="w-170 mx-auto mb-5"><p class="text-right">Balance: <span id="bal">1000</span> Taka</p></div>
+    <h1 class="text-3xl font-bold text-white text-center my-6">
+      Transaction History
+    </h1>
+    <div class="w-170 mx-auto mb-5">
+      <p class="text-right">Balance: <span id="bal">1000</span> Taka</p>
+    </div>
     <div class="overflow-x-auto h-80 w-170 mx-auto">
       <table class="table table-xs table-pin-rows table-zebra">
         <tbody id="trans-table">
           <tr class="border-success border-b-1">
             <th>
-                <div>2/11/2025</div>
-                <div>7:02:39 AM</div>
+              <div>2/11/2025</div>
+              <div>7:02:39 AM</div>
             </th>
             <td>1000</td>
             <td>Deposit</td>
-            <td><i class="fa fa-trash" aria-hidden="true"></i></td>
+            <td>
+              <svg id="dlt" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#f00000" d="M232.7 69.9L224 96L128 96C110.3 96 96 110.3 96 128C96 145.7 110.3 160 128 160L512 160C529.7 160 544 145.7 544 128C544 110.3 529.7 96 512 96L416 96L407.3 69.9C402.9 56.8 390.7 48 376.9 48L263.1 48C249.3 48 237.1 56.8 232.7 69.9zM512 208L128 208L149.1 531.1C150.7 556.4 171.7 576 197 576L443 576C468.3 576 489.3 556.4 490.9 531.1L512 208z"/></svg>
+            </td>
           </tr>
           <tr class="border-error border-b-1">
             <th>
-                <div>2/11/2025</div>
-                <div>7:02:39 AM</div>
+              <div>2/11/2025</div>
+              <div>7:02:39 AM</div>
             </th>
             <td>1000</td>
             <td>Withdraw</td>
-            <td><i id="dlt" class="fa fa-trash" aria-hidden="true"></i></td>
+            <td>
+              <svg id="dlt" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path fill="#f00000" d="M232.7 69.9L224 96L128 96C110.3 96 96 110.3 96 128C96 145.7 110.3 160 128 160L512 160C529.7 160 544 145.7 544 128C544 110.3 529.7 96 512 96L416 96L407.3 69.9C402.9 56.8 390.7 48 376.9 48L263.1 48C249.3 48 237.1 56.8 232.7 69.9zM512 208L128 208L149.1 531.1C150.7 556.4 171.7 576 197 576L443 576C468.3 576 489.3 556.4 490.9 531.1L512 208z"/></svg>
+            </td>
           </tr>
+        </tbody>
       </table>
     </div>
   </body>
