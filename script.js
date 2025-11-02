@@ -22,7 +22,7 @@ function addTrans(amount, type){
 document.getElementById("btn-dp").addEventListener("click", function(){
     const dep_amnt = parseFloat(document.getElementById("inp-dp").value);
     if(dep_amnt<0){
-        document.getElementById("value-warning").classList.remove("hidden");
+        document.getElementById("dp-value-warning").classList.remove("hidden");
     }
     else{
         const total_amnt = parseFloat(document.getElementById("bal").innerHTML);
@@ -38,7 +38,7 @@ document.getElementById("btn-wd").addEventListener("click", function(){
     const wd_amnt = parseFloat(document.getElementById("inp-wd").value);
     const total_amnt = parseFloat(document.getElementById("bal").innerHTML);
     if(wd_amnt<0 || wd_amnt > total_amnt){
-        document.getElementById("value-warning").classList.remove("hidden");
+        document.getElementById("wd-value-warning").classList.remove("hidden");
     }
     else{
         let new_amnt = total_amnt - wd_amnt;
