@@ -25,12 +25,14 @@
         <legend class="fieldset-legend">Deposit</legend>
         <div class="join">
           <input
-            type="text"
+            type="number"
             class="input join-item"
             placeholder="Amount to deposit"
+            id="inp-dp"
           />
-          <button class="btn join-item bg-success">Deposit</button>
+          <button class="btn join-item bg-success" id="btn-dp">Deposit</button>
         </div>
+        <div class="text-warning hidden mx-5" id="value-warning">Baaper Taka niye fezlami?</div>
       </fieldset>
       <fieldset
         class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
@@ -38,20 +40,20 @@
         <legend class="fieldset-legend">Withdraw</legend>
         <div class="join">
           <input
-            type="text"
+            id="inp-wd"
+            type="number"
             class="input join-item"
             placeholder="Amount to Withdraw"
           />
-          <button class="btn join-item bg-error">Withdraw</button>
+          <button id="btn-wd" class="btn join-item bg-error">Withdraw</button>
         </div>
       </fieldset>
     </div>
     <h1 class="text-3xl font-bold text-white text-center my-6" >Transaction History</h1>
-    <div class="w-170 mx-auto mb-5"><p class="text-right">Balance: <span>1000</span> Taka</p></div>
-    <div class="overflow-x-auto h-96 w-170 mx-auto">
+    <div class="w-170 mx-auto mb-5"><p class="text-right">Balance: <span id="bal">1000</span> Taka</p></div>
+    <div class="overflow-x-auto h-80 w-170 mx-auto">
       <table class="table table-xs table-pin-rows table-zebra">
-        
-        <tbody>
+        <tbody id="trans-table">
           <tr class="border-success border-b-1">
             <th>
                 <div>2/11/2025</div>
@@ -59,7 +61,7 @@
             </th>
             <td>1000</td>
             <td>Deposit</td>
-            <td>Delete</td>
+            <td><i class="fa fa-trash" aria-hidden="true"></i></td>
           </tr>
           <tr class="border-error border-b-1">
             <th>
@@ -67,8 +69,8 @@
                 <div>7:02:39 AM</div>
             </th>
             <td>1000</td>
-            <td>Deposit</td>
-            <td>Delete</td>
+            <td>Withdraw</td>
+            <td><i id="dlt" class="fa fa-trash" aria-hidden="true"></i></td>
           </tr>
       </table>
     </div>
