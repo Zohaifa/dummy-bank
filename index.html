@@ -20,7 +20,7 @@
     <h1 class="text-6xl text-center text-cyan-700 bg-cyan-100">Baap er Bank</h1>
     <div class="flex mx-32 mt-5 justify-center gap-10">
       <fieldset
-        class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
+      class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
       >
         <legend class="fieldset-legend">Deposit</legend>
         <div class="join">
@@ -47,11 +47,12 @@
       </fieldset>
     </div>
     <h1 class="text-3xl font-bold text-white text-center my-6" >Transaction History</h1>
+    <div class="w-170 mx-auto mb-5"><p class="text-right">Balance: <span>1000</span> Taka</p></div>
     <div class="overflow-x-auto h-96 w-170 mx-auto">
       <table class="table table-xs table-pin-rows table-zebra">
         
         <tbody>
-          <tr>
+          <tr class="border-success border-b-1">
             <th>
                 <div>2/11/2025</div>
                 <div>7:02:39 AM</div>
@@ -60,7 +61,7 @@
             <td>Deposit</td>
             <td>Delete</td>
           </tr>
-          <tr>
+          <tr class="border-error border-b-1">
             <th>
                 <div>2/11/2025</div>
                 <div>7:02:39 AM</div>
@@ -72,4 +73,5 @@
       </table>
     </div>
   </body>
+  <script src="./script.js"></script>
 </html>
