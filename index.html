@@ -10,8 +10,66 @@
       type="text/css"
     />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css"
+      rel="stylesheet"
+      type="text/css"
+    />
   </head>
   <body>
+    <h1 class="text-6xl text-center text-cyan-700 bg-cyan-100">Baap er Bank</h1>
+    <div class="flex mx-32 mt-5 justify-center gap-10">
+      <fieldset
+        class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
+      >
+        <legend class="fieldset-legend">Deposit</legend>
+        <div class="join">
+          <input
+            type="text"
+            class="input join-item"
+            placeholder="Amount to deposit"
+          />
+          <button class="btn join-item bg-success">Deposit</button>
+        </div>
+      </fieldset>
+      <fieldset
+        class="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4"
+      >
+        <legend class="fieldset-legend">Withdraw</legend>
+        <div class="join">
+          <input
+            type="text"
+            class="input join-item"
+            placeholder="Amount to Withdraw"
+          />
+          <button class="btn join-item bg-error">Withdraw</button>
+        </div>
+      </fieldset>
+    </div>
+    <div class="overflow-x-auto h-96 w-170 mx-auto">
+      <table class="table table-xs table-pin-rows">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Name</th>
+            <th>Job</th>
+            <th>company</th>
+            <th>location</th>
+            <th>Last Login</th>
+            <th>Favorite Color</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>1</th>
+            <td>Cy Ganderton</td>
+            <td>Quality Control Specialist</td>
+            <td>Littel, Schaden and Vandervort</td>
+            <td>Canada</td>
+            <td>12/16/2020</td>
+            <td>Blue</td>
+          </tr>
+      </table>
+    </div>
   </body>
 </html>
